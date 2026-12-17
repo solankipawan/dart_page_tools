@@ -1,0 +1,12 @@
+name: dart_page_tools
+description: Parse and format page ranges, split page indices into batches, and restore double-sided scan order in pure Dart with no runtime dependencies.
+version: 1.0.0
+repository: https://github.com/solankipawan/dart_page_tools
+topics:
+  - pdf
+  - printing
+  - scanning
+environment:
+  sdk: ^3.4.0
+dev_dependencies:
+  test: ^1.25.0
